@@ -9,5 +9,14 @@
 {"reg_date": "2026-11-30", "posted": "2026年11月30日", "channel": "IRTV Channel", "video_id": "7_OXNE9nNlw", "name": "フェイスネットワーク", "code": "3489", "dir": "down", "reason": "減収減益で着地。", "status": "pending"},
 {"reg_date": "2026-11-30", "posted": "2026年11月29日", "channel": "IRTV Channel", "video_id": "8xkRtgQreN8", "name": "マーケットエンタープライズ", "code": "3135", "dir": "up", "reason": "ネット型リユース利益2.2倍、モバイル通信事業の構造転換。", "status": "pending"},
 {"reg_date": "2026-11-30", "posted": "2026年11月29日", "channel": "田端大学 投資学部", "video_id": "kvI1p0VQ5ko", "name": "東宝", "code": "", "dir": "up", "reason": "映画ゴジラの世界的な大ヒットによる業績貢献期待。", "status": "pending"},
-{"reg_date": "2026-11-30", "posted": "2026年11月29日", "channel": "暁投資顧問の相場状況", "video_id": "2Asmmbx6bsM", "name": "エヌビディア", "code": "", "dir": "up", "reason": "来週の投資戦略として一択と推奨。", "status": "pending"}
+{"reg_date": "2026-11-30", "posted": "2026年11月29日", "channel": "暁投資顧問の相場状況", "video_id": "2Asmmbx6bsM", "name": "エヌビディア", "code": "", "dir": "up", "reason": "来週の投資戦略として一択と推奨。", "status": "pending"},
+{"reg_date": "2026-11-30", "posted": "2026年11月30日", "channel": "Sho's投資情報局", "video_id": "BUM8RS-fPms", "name": "キオクシア", "code": "", "dir": "up", "reason": "高値掴みの救済期待（動画タイトルより", "status": "pending"},
+{"reg_date": "2026-11-30", "posted": "2026年11月30日", "channel": "Bloomberg Television", "video_id": "mMvcaTtO_Jo", "name": "Nvidia", "code": "NVDA", "dir": "up", "reason": "AIラリー継続、CEOの議会証言", "status": "pending"},
+{"reg_date": "2026-11-30", "posted": "2026年11月30日", "channel": "テレ東BIZ", "video_id": "0nmuGK6oL9k", "name": "旭化成", "code": "3407", "dir": "up", "reason": "水素事業への注力による成長期待", "status": "pending"},
+{"reg_date": "2026-11-30", "posted": "2026年11月30日", "channel": "ライオン兄さんの米国株FIREが最強", "video_id": "1yQbcLXi4HQ", "name": "SpaceX", "code": "", "dir": "up", "reason": "オルカンへの特例組み入れ期待", "status": "pending"},
+{"reg_date": "2026-11-30", "posted": "2026年11月30日", "channel": "投資禅【Forget the money】", "video_id": "-ZQUURzzC7g", "name": "野村不動産ホールディングス", "code": "3231", "dir": "up", "reason": "来期配当利回り5%超の期待", "status": "pending"},
+{"reg_date": "2026-11-30", "posted": "2026年11月30日", "channel": "おーちゃん【元外銀マン】", "video_id": "zLReLEYz9o0", "name": "AIビッグテック株", "code": "", "dir": "down", "reason": "世界的な売り圧力と異常事態の発生", "status": "pending"},
+{"reg_date": "2026-11-30", "posted": "2026年11月30日", "channel": "IRTV Channel", "video_id": "4sD7gm4_tCU", "name": "MARUWA", "code": "5344", "dir": "up", "reason": "米ファンドの大量保有", "status": "pending"},
+{"reg_date": "2026-11-30", "posted": "2026年11月30日", "channel": "田端大学 投資学部", "video_id": "0IYrHqtLRpI", "name": "出前館", "code": "2484", "dir": "up", "reason": "黒字化達成による業績改善", "status": "pending"},
+{"reg_date": "2026-11-30", "posted": "2026年11月30日", "channel": "松井証券マーケットナビ", "video_id": "S5xlFQ7HLWk", "name": "天然ガスセクター", "code": "", "dir": "up", "reason": "AIデータセンターの電力需要増", "status": "pending"}
 ]
