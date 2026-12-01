@@ -18,5 +18,9 @@
 {"reg_date": "2026-11-30", "posted": "2026年11月30日", "channel": "おーちゃん【元外銀マン】", "video_id": "zLReLEYz9o0", "name": "AIビッグテック株", "code": "", "dir": "down", "reason": "世界的な売り圧力と異常事態の発生", "status": "pending"},
 {"reg_date": "2026-11-30", "posted": "2026年11月30日", "channel": "IRTV Channel", "video_id": "4sD7gm4_tCU", "name": "MARUWA", "code": "5344", "dir": "up", "reason": "米ファンドの大量保有", "status": "pending"},
 {"reg_date": "2026-11-30", "posted": "2026年11月30日", "channel": "田端大学 投資学部", "video_id": "0IYrHqtLRpI", "name": "出前館", "code": "2484", "dir": "up", "reason": "黒字化達成による業績改善", "status": "pending"},
-{"reg_date": "2026-11-30", "posted": "2026年11月30日", "channel": "松井証券マーケットナビ", "video_id": "S5xlFQ7HLWk", "name": "天然ガスセクター", "code": "", "dir": "up", "reason": "AIデータセンターの電力需要増", "status": "pending"}
+{"reg_date": "2026-11-30", "posted": "2026年11月30日", "channel": "松井証券マーケットナビ", "video_id": "S5xlFQ7HLWk", "name": "天然ガスセクター", "code": "", "dir": "up", "reason": "AIデータセンターの電力需要増", "status": "pending"},
+{"reg_date": "2026-12-01", "posted": "2026年12月01日", "channel": "堀江の投資塾", "video_id": "w4ypVBmHsCI", "name": "エヌビディア", "code": "NVDA", "dir": "down", "reason": "10月の最高値からほぼ半値になり、上昇トレンドが終了した可能性", "status": "pending"},
+{"reg_date": "2026-12-01", "posted": "2026年12月01日", "channel": "田端大学 投資学部", "video_id": "GyBa8wQfDq4", "name": "テスラ", "code": "TSLA", "dir": "up", "reason": "スペースXとの合併合意間近との報道", "status": "pending"},
+{"reg_date": "2026-12-01", "posted": "2026年11月30日", "channel": "とも米国株投資チャンネル", "video_id": "MSG6RtiF37U", "name": "NVIDIA", "code": "NVDA", "dir": "down", "reason": "買い推奨銘柄からは外れている", "status": "pending"},
+{"reg_date": "2026-12-01", "posted": "2026年11月30日", "channel": "CNBC Television", "video_id": "_OeWLxxNHWI", "name": "Anthropic", "code": "", "dir": "up", "reason": "AI関連で急騰", "status": "pending"}
 ]
