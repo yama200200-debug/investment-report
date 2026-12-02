@@ -1,0 +1,279 @@
+{
+ "generated_at": "2026-12-03T02:41:01",
+ "source_raw": "output/raw_2026-12-03.json",
+ "total_score": 63.4,
+ "coverage_pct": 84.2,
+ "note": "全体が仮置き。点数が高いほどリスクが高い。重みは仮置き・自動変更なし",
+ "records": [
+  {
+   "id": "PCEPILFE",
+   "weight": 1.0,
+   "status": "ok",
+   "score": 97.8,
+   "latest": 3.2611,
+   "transform": "yoy",
+   "reason": "前年比%",
+   "tag": ""
+  },
+  {
+   "id": "CPILFESL",
+   "weight": 1.0,
+   "status": "ok",
+   "score": 26.2,
+   "latest": 2.5658,
+   "transform": "yoy",
+   "reason": "前年比%",
+   "tag": ""
+  },
+  {
+   "id": "PAYEMS",
+   "weight": 1.0,
+   "status": "ok",
+   "score": 28.3,
+   "latest": 0.5587,
+   "transform": "yoy",
+   "reason": "前年比%",
+   "tag": ""
+  },
+  {
+   "id": "INDPRO",
+   "weight": 1.0,
+   "status": "ok",
+   "score": 6.5,
+   "latest": 1.6594,
+   "transform": "yoy",
+   "reason": "前年比%",
+   "tag": ""
+  },
+  {
+   "id": "PMAIZMTUSDM",
+   "weight": 1.0,
+   "status": "ok",
+   "score": 76.1,
+   "latest": 9.5475,
+   "transform": "yoy",
+   "reason": "前年比%",
+   "tag": ""
+  },
+  {
+   "id": "PWHEAMTUSDM",
+   "weight": 1.0,
+   "status": "ok",
+   "score": 84.8,
+   "latest": 38.184,
+   "transform": "yoy",
+   "reason": "前年比%",
+   "tag": ""
+  },
+  {
+   "id": "PSOYBUSDM",
+   "weight": 1.0,
+   "status": "ok",
+   "score": 93.5,
+   "latest": 23.4832,
+   "transform": "yoy",
+   "reason": "前年比%",
+   "tag": ""
+  },
+  {
+   "id": "UNRATE",
+   "weight": 1.0,
+   "status": "ok",
+   "score": 32.4,
+   "latest": 4.1,
+   "transform": "level",
+   "reason": "水準",
+   "tag": ""
+  },
+  {
+   "id": "FEDFUNDS",
+   "weight": 1.0,
+   "status": "ok",
+   "score": 31.9,
+   "latest": 3.88,
+   "transform": "level",
+   "reason": "水準",
+   "tag": ""
+  },
+  {
+   "id": "DGS2",
+   "weight": 1.0,
+   "status": "ok",
+   "score": 90.0,
+   "latest": 4.74,
+   "transform": "level",
+   "reason": "水準",
+   "tag": ""
+  },
+  {
+   "id": "LONG_RATE",
+   "weight": 1.0,
+   "status": "ok",
+   "score": 93.9,
+   "latest": 4.93,
+   "transform": "level",
+   "reason": "水準",
+   "tag": ""
+  },
+  {
+   "id": "BAMLH0A0HYM2",
+   "weight": 1.0,
+   "status": "ok",
+   "score": 91.5,
+   "latest": 3.51,
+   "transform": "level",
+   "reason": "水準",
+   "tag": ""
+  },
+  {
+   "id": "VIX",
+   "weight": 1.0,
+   "status": "ok",
+   "score": 77.4,
+   "latest": 19.26,
+   "transform": "level",
+   "reason": "水準",
+   "tag": ""
+  },
+  {
+   "id": "WTI",
+   "weight": 1.0,
+   "status": "ok",
+   "score": 73.1,
+   "latest": 82.24,
+   "transform": "level",
+   "reason": "水準",
+   "tag": ""
+  },
+  {
+   "id": "ONI",
+   "weight": 1.0,
+   "status": "ok",
+   "score": 98.5,
+   "latest": 2.51,
+   "transform": "level",
+   "reason": "水準",
+   "tag": ""
+  },
+  {
+   "id": "USDJPY",
+   "weight": 1.0,
+   "status": "ok",
+   "score": 11.8,
+   "latest": 159.28,
+   "transform": "level",
+   "reason": "水準",
+   "tag": ""
+  },
+  {
+   "id": "TSMC_REV_MONTHLY",
+   "weight": 0.0,
+   "status": "ok",
+   "score": null,
+   "latest": null,
+   "transform": null,
+   "reason": "重み0(対象外または要確認)",
+   "tag": "AI・半導体枠: 仮置き・未検証"
+  },
+  {
+   "id": "SHIPPING_PPI",
+   "weight": 0.0,
+   "status": "ok",
+   "score": null,
+   "latest": null,
+   "transform": null,
+   "reason": "重み0(対象外または要確認)",
+   "tag": ""
+  },
+  {
+   "id": "TAIWAN_EXPORT_ORDERS",
+   "weight": 1.0,
+   "status": "missing",
+   "score": null,
+   "latest": null,
+   "transform": null,
+   "reason": "status=missing",
+   "tag": ""
+  },
+  {
+   "id": "CAPEX_GUIDANCE",
+   "weight": 1.0,
+   "status": "missing",
+   "score": null,
+   "latest": null,
+   "transform": null,
+   "reason": "status=missing",
+   "tag": ""
+  },
+  {
+   "id": "BDRY",
+   "weight": 1.0,
+   "status": "missing",
+   "score": null,
+   "latest": null,
+   "transform": null,
+   "reason": "status=missing",
+   "tag": ""
+  },
+  {
+   "id": "KBW_BKX",
+   "weight": 0.0,
+   "status": "excluded",
+   "score": null,
+   "latest": null,
+   "transform": null,
+   "reason": "重み0(対象外または要確認)",
+   "tag": ""
+  },
+  {
+   "id": "TAIWAN_ORDERS_AUTO",
+   "weight": 0.0,
+   "status": "missing",
+   "score": null,
+   "latest": null,
+   "transform": null,
+   "reason": "重み0(対象外または要確認)",
+   "tag": ""
+  },
+  {
+   "id": "AI_CAPEX_BIG4",
+   "weight": 0.0,
+   "status": "ok",
+   "score": null,
+   "latest": null,
+   "transform": null,
+   "reason": "重み0(対象外または要確認)",
+   "tag": ""
+  },
+  {
+   "id": "WB_WHEAT_HRW",
+   "weight": 0.0,
+   "status": "ok",
+   "score": null,
+   "latest": null,
+   "transform": null,
+   "reason": "重み0(対象外または要確認)",
+   "tag": ""
+  },
+  {
+   "id": "WB_MAIZE",
+   "weight": 0.0,
+   "status": "ok",
+   "score": null,
+   "latest": null,
+   "transform": null,
+   "reason": "重み0(対象外または要確認)",
+   "tag": ""
+  },
+  {
+   "id": "WB_SOYBEANS",
+   "weight": 0.0,
+   "status": "ok",
+   "score": null,
+   "latest": null,
+   "transform": null,
+   "reason": "重み0(対象外または要確認)",
+   "tag": ""
+  }
+ ]
+}
