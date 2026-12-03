@@ -25165,10 +25165,10 @@
   "series_id": "DCOILWTICO",
   "series_name": "WTI原油",
   "rule_version": "base_prev_close_v1",
-  "computed_at": "2026-11-26T13:33:16+09:00",
+  "computed_at": "2026-12-04T06:52:58+09:00",
   "base_date": "2026-11-23",
   "ret_1d_pct": 1.0071,
-  "ret_5d_pct": null,
+  "ret_5d_pct": 6.5095,
   "ret_20d_pct": null
  }
 ]
