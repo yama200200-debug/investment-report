@@ -391,5 +391,22 @@
       "own-research"
     ],
     "retrieved_at": "2026-11-18T12:48:12+09:00"
+  },
+  {
+    "schema_version": 1,
+    "source": "quantpedia",
+    "guid": "https://quantpedia.com/?p=47360",
+    "title": "Crude Oil Futures Expiration",
+    "url": "https://quantpedia.com/crude-oil-futures-expiration/",
+    "published": "2026-12-02T22:07:47+00:00",
+    "categories": [
+      "Blog Post",
+      "calendar effect",
+      "crude oil",
+      "futures",
+      "market timing",
+      "seasonality"
+    ],
+    "retrieved_at": "2026-12-04T06:43:22+09:00"
   }
 ]
