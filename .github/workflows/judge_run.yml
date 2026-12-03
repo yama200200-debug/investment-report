@@ -1,5 +1,7 @@
 name: judge_run
 on:
+  schedule:
+    - cron: "0 23 * * 0-4"
   workflow_dispatch:
     inputs:
       write:
@@ -10,16 +12,16 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
+    env:
+      WRITE: ${{ github.event_name == 'schedule' && 'true' || inputs.write }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: python scripts/judge_run.py
-        env:
-          WRITE: ${{ inputs.write }}
       - name: commit results
-        if: ${{ inputs.write == 'true' }}
+        if: ${{ env.WRITE == 'true' }}
         run: |
           if [ -f data/prediction_results.json ]; then
             git config user.name "github-actions"
