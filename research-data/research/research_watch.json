@@ -408,5 +408,17 @@
       "seasonality"
     ],
     "retrieved_at": "2026-12-04T06:43:22+09:00"
+  },
+  {
+    "schema_version": 1,
+    "source": "quantpedia",
+    "guid": "https://quantpedia.com/?p=48192",
+    "title": "Earnings-Calendar Seasonality in SPY: Which Month of the Quarter to Own",
+    "url": "https://quantpedia.com/earnings-calendar-seasonality-in-spy-which-month-of-the-quarter-to-own/",
+    "published": "2026-12-04T14:03:15+00:00",
+    "categories": [
+      "Blog Post"
+    ],
+    "retrieved_at": "2026-12-05T12:45:46+09:00"
   }
 ]
