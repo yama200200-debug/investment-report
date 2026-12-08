@@ -24983,11 +24983,11 @@
   "series_id": "NIKKEI225",
   "series_name": "日経平均",
   "rule_version": "base_prev_close_v1",
-  "computed_at": "2026-11-14T11:45:00+09:00",
+  "computed_at": "2026-12-08T16:55:30+09:00",
   "base_date": "2026-11-06",
   "ret_1d_pct": 2.3344,
   "ret_5d_pct": 6.4553,
-  "ret_20d_pct": null
+  "ret_20d_pct": 3.8106
  },
  {
   "schema_version": 1,
@@ -24997,11 +24997,11 @@
   "series_id": "SP500",
   "series_name": "S&P500",
   "rule_version": "base_prev_close_v1",
-  "computed_at": "2026-11-14T11:45:00+09:00",
+  "computed_at": "2026-12-08T16:55:30+09:00",
   "base_date": "2026-11-06",
   "ret_1d_pct": 2.3463,
   "ret_5d_pct": 2.5053,
-  "ret_20d_pct": null
+  "ret_20d_pct": -2.0919
  },
  {
   "schema_version": 1,
@@ -25011,11 +25011,11 @@
   "series_id": "VIXCLS",
   "series_name": "VIX",
   "rule_version": "base_prev_close_v1",
-  "computed_at": "2026-11-17T13:49:44+09:00",
+  "computed_at": "2026-12-08T16:55:30+09:00",
   "base_date": "2026-11-06",
   "ret_1d_pct": -22.3089,
   "ret_5d_pct": -24.727,
-  "ret_20d_pct": null
+  "ret_20d_pct": -15.4836
  },
  {
   "schema_version": 1,
