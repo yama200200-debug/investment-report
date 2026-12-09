@@ -420,5 +420,23 @@
       "Blog Post"
     ],
     "retrieved_at": "2026-12-05T12:45:46+09:00"
+  },
+  {
+    "schema_version": 1,
+    "source": "quantpedia",
+    "guid": "https://quantpedia.com/?p=48128",
+    "title": "Don’t Mix What Should Be Separated: Why Combining Value and Momentum Signals Destroys Alpha",
+    "url": "https://quantpedia.com/dont-mix-what-should-be-separated-why-combining-value-and-momentum-signals-destroys-alpha/",
+    "published": "2026-12-08T13:48:56+00:00",
+    "categories": [
+      "Blog Post",
+      "equity long short",
+      "factor investing",
+      "momentum",
+      "momentum in stocks",
+      "smart beta",
+      "value"
+    ],
+    "retrieved_at": "2026-12-09T16:00:49+09:00"
   }
 ]
