@@ -25170,5 +25170,19 @@
   "ret_1d_pct": 1.0071,
   "ret_5d_pct": 6.5095,
   "ret_20d_pct": null
+ },
+ {
+  "schema_version": 1,
+  "record_id": "astro-full_moon-20261124T1453Z",
+  "event": "full_moon",
+  "event_date_utc": "2026-11-24",
+  "series_id": "DEXJPUS",
+  "series_name": "USDJPY(円/ドル)",
+  "rule_version": "base_prev_close_v1",
+  "computed_at": "2026-12-09T16:14:53+09:00",
+  "base_date": "2026-11-23",
+  "ret_1d_pct": -0.0816,
+  "ret_5d_pct": 0.7408,
+  "ret_20d_pct": null
  }
 ]
