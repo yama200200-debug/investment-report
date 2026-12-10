@@ -134,6 +134,8 @@ if raw_files:
             parts.append("位置は履歴不足のため非表示")
         num = "%.1f" % v if v < 1000 else "{:,.0f}".format(v)
         ref_lines.append("・%s %s(%s)" % (name(x), num, " / ".join(parts)))
+        if rid == "SHIPPING_PPI":
+            ref_lines.append("※海運PPIの補助検定は、較正実験で偽陽性が名目より多めに出るため参考情報です")
 if ref_lines:
     L.append("■ 参考表示(総合点には加算しません・点数化なし・重み0)")
     L.extend(ref_lines)
@@ -144,3 +146,4 @@ with open(out, "w", encoding="utf-8") as f:
     f.write("\n".join(L) + "\n")
 print("保存:", out)
 print("\n".join(L))
+
