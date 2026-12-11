@@ -25198,5 +25198,33 @@
   "ret_1d_pct": -1.0953,
   "ret_5d_pct": null,
   "ret_20d_pct": null
+ },
+ {
+  "schema_version": 1,
+  "record_id": "astro-new_moon-20261209T0051Z",
+  "event": "new_moon",
+  "event_date_utc": "2026-12-09",
+  "series_id": "SP500",
+  "series_name": "S&P500",
+  "rule_version": "base_prev_close_v1",
+  "computed_at": "2026-12-11T20:49:43+09:00",
+  "base_date": "2026-12-08",
+  "ret_1d_pct": 0.0136,
+  "ret_5d_pct": null,
+  "ret_20d_pct": null
+ },
+ {
+  "schema_version": 1,
+  "record_id": "astro-new_moon-20261209T0051Z",
+  "event": "new_moon",
+  "event_date_utc": "2026-12-09",
+  "series_id": "VIXCLS",
+  "series_name": "VIX",
+  "rule_version": "base_prev_close_v1",
+  "computed_at": "2026-12-11T20:49:43+09:00",
+  "base_date": "2026-12-08",
+  "ret_1d_pct": -5.0389,
+  "ret_5d_pct": null,
+  "ret_20d_pct": null
  }
 ]
