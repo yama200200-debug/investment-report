@@ -323,5 +323,14 @@
 {"reg_date": "2026-12-11", "posted": "2026年12月11日", "channel": "CNBC Television", "video_id": "cCzZmPP0QXQ", "name": "コストコ・ホールセール", "code": "COST", "dir": "up", "reason": "圧倒的な規模の優位性を活かした価格競争力と安定した業績のため", "status": "pending"},
 {"reg_date": "2026-12-11", "posted": "2026年12月11日", "channel": "CNBC Television", "video_id": "jHv9LpdK0-s", "name": "ロウズ", "code": "LOW", "dir": "up", "reason": "厳しい住宅市場の中でも経営努力によるシェア拡大が評価されるため", "status": "pending"},
 {"reg_date": "2026-12-11", "posted": "2026年12月10日", "channel": "CNBC Television", "video_id": "_b0qQZLdFM0", "name": "ボーイング", "code": "BA", "dir": "up", "reason": "足元の苦境にもかかわらず中長期的な回復ポテンシャルを見込んだ保持のため", "status": "pending"},
-{"reg_date": "2026-12-11", "posted": "2026年12月10日", "channel": "Principles by Ray Dalio", "video_id": "qUFaVjxicDo", "name": "金・貴金属資産", "code": "GOLD", "dir": "up", "reason": "債務拡大と経済サイクルリスクに対する究極のヘッジ手段となるため", "status": "pending"}
+{"reg_date": "2026-12-11", "posted": "2026年12月10日", "channel": "Principles by Ray Dalio", "video_id": "qUFaVjxicDo", "name": "金・貴金属資産", "code": "GOLD", "dir": "up", "reason": "債務拡大と経済サイクルリスクに対する究極のヘッジ手段となるため", "status": "pending"},
+{"reg_date": "2026-12-12", "posted": "2026年12月12日", "channel": "松井証券マーケットナビ", "video_id": "usuImzd9qbc", "name": "不二家", "code": "2283", "dir": "up", "reason": "充実した株主優待内容による個人投資家の買い需要が期待できるため", "status": "pending"},
+{"reg_date": "2026-12-12", "posted": "2026年12月11日", "channel": "松井証券マーケットナビ", "video_id": "8DbB9svDYb4", "name": "ソフトバンクグループ", "code": "9984", "dir": "up", "reason": "AIおよび通信インフラ関連としての展開が期待されるため", "status": "pending"},
+{"reg_date": "2026-12-12", "posted": "2026年12月12日", "channel": "田端大学 投資学部", "video_id": "1lIcDM00vT4", "name": "SQUEEZE", "code": "9258", "dir": "up", "reason": "上場後の業績成長や個別銘柄としての注目度が高いため", "status": "pending"},
+{"reg_date": "2026-12-12", "posted": "2026年12月11日", "channel": "田端大学 投資学部", "video_id": "hpk-2hDzUIU", "name": "共立メンテナンス", "code": "9616", "dir": "up", "reason": "業績の好調やインバウンド需要の取り込みが評価されているため", "status": "pending"},
+{"reg_date": "2026-12-12", "posted": "2026年12月11日", "channel": "田端大学 投資学部", "video_id": "30bQyAZomBw", "name": "リアルゲイト", "code": "5532", "dir": "up", "reason": "社外取締役の参画による経営体制の強化が期待されるため", "status": "pending"},
+{"reg_date": "2026-12-12", "posted": "2026年12月12日", "channel": "Sho's投資情報局", "video_id": "0mXFhKSQ1VI", "name": "キオクシア", "code": "285A", "dir": "down", "reason": "NANDメモリー価格急落の直撃を受け急落しているため", "status": "pending"},
+{"reg_date": "2026-12-12", "posted": "2026年12月12日", "channel": "ライオン兄さんの米国株FIRE", "video_id": "2JPJU5DAwfc", "name": "NVIDIA", "code": "NVDA", "dir": "down", "reason": "成長に対する不透明感が意識されているため", "status": "pending"},
+{"reg_date": "2026-12-12", "posted": "2026年12月12日", "channel": "Bloomberg Television", "video_id": "7pvtgc0ehp8", "name": "エレクトロニック・アーツ", "code": "EA", "dir": "up", "reason": "ゲーミフィケーションの潮流をリードする企業として評価されているため", "status": "pending"},
+{"reg_date": "2026-12-12", "posted": "2026年12月11日", "channel": "Value Investing with Sven Carlin", "video_id": "kP6kFne-IN8", "name": "イートロ", "code": "ETOR", "dir": "up", "reason": "1株当たり現金保有額に対する割安感が評価できるため", "status": "pending"}
 ]
