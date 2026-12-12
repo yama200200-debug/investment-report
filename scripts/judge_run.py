@@ -55,8 +55,13 @@ def fetch(t):
 
 
 def posted_date(s):
-    y, m, d = map(int, re.match(r"(\d{4})年(\d{1,2})月(\d{1,2})日", s).groups())
-    return "%04d-%02d-%02d" % (y, m, d)
+    # 「2026年12月4日」と「2026-12-03」の両形式に対応。どちらでもなければ None を返す(止めない)
+    s = (s or "").strip()
+    m = re.match(r"(\d{4})年(\d{1,2})月(\d{1,2})日", s) or re.match(r"(\d{4})-(\d{1,2})-(\d{1,2})", s)
+    if not m:
+        return None
+    y, mo, d = map(int, m.groups())
+    return "%04d-%02d-%02d" % (y, mo, d)
 
 
 recs = json.load(open(SRC, encoding="utf-8"))
@@ -91,6 +96,10 @@ for r in recs:
         continue
     rows = cache[t][0]
     pd = posted_date(r["posted"])
+    if pd is None:
+        stats["判定不能"] += 1
+        print(f"- {nm} / posted={r.get('posted')!r}: 判定不能(投稿日の形式不明)")
+        continue
     i = next((k for k, (d, _) in enumerate(rows) if d >= pd), None)
     if i is None or i + HORIZON >= len(rows):
         stats["待機"] += 1
