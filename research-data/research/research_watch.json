@@ -438,5 +438,17 @@
       "value"
     ],
     "retrieved_at": "2026-12-09T16:00:49+09:00"
+  },
+  {
+    "schema_version": 1,
+    "source": "quantpedia",
+    "guid": "https://quantpedia.com/?p=48845",
+    "title": "Quantpedia in November 2026",
+    "url": "https://quantpedia.com/quantpedia-in-november-2026/",
+    "published": "2026-12-12T13:06:57+00:00",
+    "categories": [
+      "Blog Post"
+    ],
+    "retrieved_at": "2026-12-13T18:44:45+09:00"
   }
 ]
