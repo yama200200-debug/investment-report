@@ -11,7 +11,7 @@ HORIZON = 5        # 営業日(仮置き)
 THRESHOLD = 0.0    # 騰落率%(未決定・仮置き)
 WRITE = os.environ.get("WRITE", "false") == "true"
 
-EXCLUDE = {"NI225", "SOX", "USDJPY", "ALLCAN", "IPO", "CASH", "PRIVATE"}
+EXCLUDE = {"NI225", "SOX", "USDJPY", "ALLCAN", "IPO", "CASH", "PRIVATE", "IDR", "CL", "WTI", "USD", "GOLD", "BTC"}
 NAME_MAP = {
     "キオクシア": "285A.T",
     "東宝": "9602.T",
@@ -26,6 +26,8 @@ def base_name(name):
 
 
 def resolve(rec):
+    if rec.get("video_id") in {"Yust1Y6P7XY", "E1v0XLPH8B8", "1lIcDM00vT4", "Wh6AyRHNuVU"}:
+        return None, "対象外(仮置き)"
     nm = base_name(rec["name"])
     code = (rec.get("code") or "").strip()
     if nm in NAME_MAP:
