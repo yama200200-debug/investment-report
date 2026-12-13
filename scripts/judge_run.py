@@ -119,6 +119,7 @@ for r in recs:
         "judged_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
     })
     stats["追記対象"] += 1
+    print(f"追記予定: {nm} / code={r.get('code')!r} -> {t} ({cache[t][1]}) / {r['dir']} / 投稿{pd} / {bd}→{td} {ret:+.1f}% {result}")
 
 print("--- Yahoo名の確認 ---")
 for t, v in cache.items():
