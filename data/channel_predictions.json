@@ -343,5 +343,13 @@
 {"reg_date": "2026-12-13", "posted": "2026年12月12日", "channel": "ウルフ村田【急騰株チャンネル】", "video_id": "RurDiTz4ma8", "name": "東証スタンダードおよびグロース市場の急騰候補銘柄（各コード）", "code": "", "dir": "up", "reason": "テンバガー候補として独自の需給・カタリストを備えているため", "status": "pending"},
 {"reg_date": "2026-12-13", "posted": "2026年12月12日", "channel": "暁投資顧問の相場状況", "video_id": "CabzKNdd-jY", "name": "日経225先物（指数）", "code": "", "dir": "up", "reason": "会員向けの先物レスキュー戦略に基づく上昇期待のため", "status": "pending"},
 {"reg_date": "2026-12-13", "posted": "2026年12月12日", "channel": "暁投資顧問の相場状況", "video_id": "SpjZ9es5pj8", "name": "日経平均株価（指数）", "code": "", "dir": "up", "reason": "空売り比率の上昇が下値支持や踏み上げ相場の前兆となるため", "status": "pending"},
-{"reg_date": "2026-12-13", "posted": "2026年12月12日", "channel": "投資禅", "video_id": "jPkY77IeIOg", "name": "連続増配高配当株5銘柄（各コード）", "code": "", "dir": "up", "reason": "配当利回りが4%を超え10年以上の連続増配実績があり割安に放置されているため", "status": "pending"}
+{"reg_date": "2026-12-13", "posted": "2026年12月12日", "channel": "投資禅", "video_id": "jPkY77IeIOg", "name": "連続増配高配当株5銘柄（各コード）", "code": "", "dir": "up", "reason": "配当利回りが4%を超え10年以上の連続増配実績があり割安に放置されているため", "status": "pending"},
+{"reg_date": "2026-12-14", "posted": "2026年12月13日", "channel": "暁投資顧問の相場状況", "video_id": "cHMFzip7IrM", "name": "日経平均株価（日経225）", "code": "", "dir": "up", "reason": "今から約2週間、底打ちからの反発が期待できるため", "status": "pending"},
+{"reg_date": "2026-12-14", "posted": "2026年12月14日", "channel": "【ほぼ日】日本株速報ちゃんねる", "video_id": "BsuI7SWOoe0", "name": "ソフトバンクグループ", "code": "9984", "dir": "up", "reason": "今から約2週間、市場全体の反発に連動して上値追いが見込めるため", "status": "pending"},
+{"reg_date": "2026-12-14", "posted": "2026年12月14日", "channel": "松井証券マーケットナビ", "video_id": "Pubq4-A_Z_Q", "name": "キオクシア", "code": "285A", "dir": "down", "reason": "今から約2週間、急落後の影響とボラティリティが大きいため", "status": "pending"},
+{"reg_date": "2026-12-14", "posted": "2026年12月14日", "channel": "藤ノ井俊樹の日本株応援チャンネル", "video_id": "jZdE5AfQn8k", "name": "FUNDINNO", "code": "462A", "dir": "down", "reason": "今から約半年、営業収益の急減と赤字転落による業績悪化が懸念されるため", "status": "pending"},
+{"reg_date": "2026-12-14", "posted": "2026年12月14日", "channel": "田端大学 投資学部", "video_id": "kdtrZVo4U3s", "name": "NASDAQ100", "code": "NDX", "dir": "up", "reason": "今から約2週間、長期金利低下やアンソロピックの追加を契機に上値が期待できるため", "status": "pending"},
+{"reg_date": "2026-12-14", "posted": "2026年12月13日", "channel": "Sho's投資情報局", "video_id": "8Jnvfs31tiA", "name": "キオクシア", "code": "285A", "dir": "down", "reason": "今から約2週間、海外投資家の売りや半導体株の急落トレンドに巻き込まれているため", "status": "pending"},
+{"reg_date": "2026-12-14", "posted": "2026年12月13日", "channel": "ライオン兄さんの米国株FIRE", "video_id": "Xluf8m6bvrU", "name": "S&P500", "code": "SPY", "dir": "up", "reason": "今から約1年以上、過去の統計データや長期の経済成長トレンドを背景に上昇が期待できるため", "status": "pending"},
+{"reg_date": "2026-12-14", "posted": "2026年12月13日", "channel": "米国株よっちゃん（テクニカル）", "video_id": "ukTuSwR3waE", "name": "NASDAQ100", "code": "NDX", "dir": "up", "reason": "今から約2週間、テクニカルな支持線からの反発や上昇トレンドの維持が期待できるため", "status": "pending"}
 ]
