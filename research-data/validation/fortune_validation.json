@@ -25081,11 +25081,11 @@
   "series_id": "DEXJPUS",
   "series_name": "USDJPY(円/ドル)",
   "rule_version": "base_prev_close_v1",
-  "computed_at": "2026-11-24T15:32:47+09:00",
+  "computed_at": "2026-12-16T01:17:18+09:00",
   "base_date": "2026-11-06",
   "ret_1d_pct": -0.1517,
   "ret_5d_pct": 0.8974,
-  "ret_20d_pct": null
+  "ret_20d_pct": 1.5421
  },
  {
   "schema_version": 1,
@@ -25095,11 +25095,11 @@
   "series_id": "DEXJPUS",
   "series_name": "USDJPY(円/ドル)",
   "rule_version": "base_prev_close_v1",
-  "computed_at": "2026-11-24T15:32:47+09:00",
+  "computed_at": "2026-12-16T01:17:18+09:00",
   "base_date": "2026-11-12",
   "ret_1d_pct": 0.2068,
   "ret_5d_pct": 0.1003,
-  "ret_20d_pct": null
+  "ret_20d_pct": 1.084
  },
  {
   "schema_version": 1,
@@ -25193,10 +25193,10 @@
   "series_id": "NIKKEI225",
   "series_name": "日経平均",
   "rule_version": "base_prev_close_v1",
-  "computed_at": "2026-12-10T19:53:13+09:00",
+  "computed_at": "2026-12-16T01:17:18+09:00",
   "base_date": "2026-12-08",
   "ret_1d_pct": -1.0953,
-  "ret_5d_pct": null,
+  "ret_5d_pct": -3.0229,
   "ret_20d_pct": null
  },
  {
@@ -25224,6 +25224,20 @@
   "computed_at": "2026-12-11T20:49:43+09:00",
   "base_date": "2026-12-08",
   "ret_1d_pct": -5.0389,
+  "ret_5d_pct": null,
+  "ret_20d_pct": null
+ },
+ {
+  "schema_version": 1,
+  "record_id": "astro-new_moon-20261209T0051Z",
+  "event": "new_moon",
+  "event_date_utc": "2026-12-09",
+  "series_id": "DEXJPUS",
+  "series_name": "USDJPY(円/ドル)",
+  "rule_version": "base_prev_close_v1",
+  "computed_at": "2026-12-16T01:17:18+09:00",
+  "base_date": "2026-12-08",
+  "ret_1d_pct": 0.2801,
   "ret_5d_pct": null,
   "ret_20d_pct": null
  }
