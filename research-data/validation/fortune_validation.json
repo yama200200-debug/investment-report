@@ -25207,10 +25207,10 @@
   "series_id": "SP500",
   "series_name": "S&P500",
   "rule_version": "base_prev_close_v1",
-  "computed_at": "2026-12-11T20:49:43+09:00",
+  "computed_at": "2026-12-16T18:58:59+09:00",
   "base_date": "2026-12-08",
   "ret_1d_pct": 0.0136,
-  "ret_5d_pct": null,
+  "ret_5d_pct": -5.0106,
   "ret_20d_pct": null
  },
  {
