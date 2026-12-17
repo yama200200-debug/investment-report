@@ -450,5 +450,24 @@
       "Blog Post"
     ],
     "retrieved_at": "2026-12-13T18:44:45+09:00"
+  },
+  {
+    "schema_version": 1,
+    "source": "quantpedia",
+    "guid": "https://quantpedia.com/?p=47460",
+    "title": "Timing Volatility with RSI – A Potential Crisis Hedge for Equities",
+    "url": "https://quantpedia.com/timing-volatility-with-rsi-a-potential-crisis-hedge-for-equities/",
+    "published": "2026-12-16T10:09:27+00:00",
+    "categories": [
+      "Blog Post",
+      "backtesting",
+      "benchmarking",
+      "crisis hedge",
+      "futures",
+      "market timing",
+      "own-research",
+      "volatility hedging"
+    ],
+    "retrieved_at": "2026-12-17T11:42:26+09:00"
   }
 ]
