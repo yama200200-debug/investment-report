@@ -25109,11 +25109,11 @@
   "series_id": "DCOILWTICO",
   "series_name": "WTI原油",
   "rule_version": "base_prev_close_v1",
-  "computed_at": "2026-11-26T13:33:16+09:00",
+  "computed_at": "2026-12-17T11:54:12+09:00",
   "base_date": "2026-11-12",
   "ret_1d_pct": -0.3684,
   "ret_5d_pct": -5.9805,
-  "ret_20d_pct": null
+  "ret_20d_pct": -14.4095
  },
  {
   "schema_version": 1,
@@ -25221,10 +25221,10 @@
   "series_id": "VIXCLS",
   "series_name": "VIX",
   "rule_version": "base_prev_close_v1",
-  "computed_at": "2026-12-11T20:49:43+09:00",
+  "computed_at": "2026-12-17T11:54:12+09:00",
   "base_date": "2026-12-08",
   "ret_1d_pct": -5.0389,
-  "ret_5d_pct": null,
+  "ret_5d_pct": 16.3536,
   "ret_20d_pct": null
  },
  {
@@ -25239,6 +25239,20 @@
   "base_date": "2026-12-08",
   "ret_1d_pct": 0.2801,
   "ret_5d_pct": null,
+  "ret_20d_pct": null
+ },
+ {
+  "schema_version": 1,
+  "record_id": "astro-new_moon-20261209T0051Z",
+  "event": "new_moon",
+  "event_date_utc": "2026-12-09",
+  "series_id": "DCOILWTICO",
+  "series_name": "WTI原油",
+  "rule_version": "base_prev_close_v1",
+  "computed_at": "2026-12-17T11:54:12+09:00",
+  "base_date": "2026-12-08",
+  "ret_1d_pct": -0.3325,
+  "ret_5d_pct": -7.695,
   "ret_20d_pct": null
  }
 ]
