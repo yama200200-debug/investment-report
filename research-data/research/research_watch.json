@@ -469,5 +469,23 @@
       "volatility hedging"
     ],
     "retrieved_at": "2026-12-17T11:42:26+09:00"
+  },
+  {
+    "schema_version": 1,
+    "source": "quantpedia",
+    "guid": "https://quantpedia.com/?p=47315",
+    "title": "Buy the Panic, Skip the Euphoria: The Internal Bar Strength Effect Thirteen Years Later (2013–2026)",
+    "url": "https://quantpedia.com/buy-the-panic-skip-the-euphoria-the-internal-bar-strength-effect-thirteen-years-later-2013-2026/",
+    "published": "2026-12-21T12:50:59+00:00",
+    "categories": [
+      "Blog Post",
+      "equity long short",
+      "ETFs",
+      "Internal Bar Strength",
+      "market timing",
+      "own-research",
+      "reversal"
+    ],
+    "retrieved_at": "2026-12-22T12:27:30+09:00"
   }
 ]
