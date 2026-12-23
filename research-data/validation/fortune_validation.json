@@ -25151,11 +25151,11 @@
   "series_id": "VIXCLS",
   "series_name": "VIX",
   "rule_version": "base_prev_close_v1",
-  "computed_at": "2026-12-03T02:55:14+09:00",
+  "computed_at": "2026-12-23T11:58:21+09:00",
   "base_date": "2026-11-23",
   "ret_1d_pct": -0.9767,
   "ret_5d_pct": -17.5056,
-  "ret_20d_pct": null
+  "ret_20d_pct": -36.1382
  },
  {
   "schema_version": 1,
