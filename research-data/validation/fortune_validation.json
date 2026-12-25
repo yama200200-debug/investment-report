@@ -25254,5 +25254,19 @@
   "ret_1d_pct": -0.3325,
   "ret_5d_pct": -7.695,
   "ret_20d_pct": null
+ },
+ {
+  "schema_version": 1,
+  "record_id": "astro-full_moon-20261224T0128Z",
+  "event": "full_moon",
+  "event_date_utc": "2026-12-24",
+  "series_id": "NIKKEI225",
+  "series_name": "日経平均",
+  "rule_version": "base_prev_close_v1",
+  "computed_at": "2026-12-25T11:48:32+09:00",
+  "base_date": "2026-12-23",
+  "ret_1d_pct": 0.6957,
+  "ret_5d_pct": null,
+  "ret_20d_pct": null
  }
 ]
