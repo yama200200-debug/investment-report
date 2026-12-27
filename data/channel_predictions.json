@@ -664,5 +664,10 @@
 {"reg_date": "2026-12-26", "posted": "2026年12月25日", "channel": "ライオン兄さんの米国株FIRE", "video_id": "d-IZcZuADUM", "name": "次世代成長株", "code": "", "dir": "up", "reason": "少額分散投資によりリスクを抑えつつ将来の爆発的成長を狙えるため", "status": "pending", "period": "今から約1年以上"},
 {"reg_date": "2026-12-26", "posted": "2026年12月26日", "channel": "バフェット太郎の投資チャンネル", "video_id": "S-IQQApkTz4", "name": "S&P500", "code": "SPY", "dir": "down", "reason": "ウォール街の見通しが分かれ警戒感が高まっているため", "status": "pending", "period": "今から約半年"},
 {"reg_date": "2026-12-26", "posted": "2026年12月26日", "channel": "元機関投資家トレーダー堀江の投資塾", "video_id": "qnVrCPq32sw", "name": "SOX指数", "code": "SOX", "dir": "down", "reason": "ITバブル崩壊時と同じ異変が発生し半値以下になるリスクがあるため", "status": "pending", "period": "今から約半年"},
-{"reg_date": "2026-12-26", "posted": "2026年12月26日", "channel": "Bloomberg Television", "video_id": "2eCs-fs4nVE", "name": "マイクロソフト", "code": "MSFT", "dir": "up", "reason": "OpenAIの音声制御システムなどAI機能の拡充による優位性のため", "status": "pending", "period": "今から約半年"}
+{"reg_date": "2026-12-26", "posted": "2026年12月26日", "channel": "Bloomberg Television", "video_id": "2eCs-fs4nVE", "name": "マイクロソフト", "code": "MSFT", "dir": "up", "reason": "OpenAIの音声制御システムなどAI機能の拡充による優位性のため", "status": "pending", "period": "今から約半年"},
+{"reg_date": "2026-12-27", "posted": "2026年12月27日", "channel": "テレ東BIZ", "video_id": "YX60nHvEIcw", "name": "IHI", "code": "7013", "dir": "up", "reason": "防衛技術や宇宙関連の需要拡大が期待できるため", "status": "pending", "period": "今から約半年"},
+{"reg_date": "2026-12-27", "posted": "2026年12月26日", "channel": "テレ東BIZ", "video_id": "AHpiDdqucwA", "name": "東亞合成", "code": "4041", "dir": "up", "reason": "半導体関連や化学品事業の成長が見込めるため", "status": "pending", "period": "今から約半年"},
+{"reg_date": "2026-12-27", "posted": "2026年12月27日", "channel": "田端大学 投資学部", "video_id": "QEjc-w20czg", "name": "ERTH Group", "code": "6072", "dir": "up", "reason": "新株予約権の引き受けなど今後の事業展開に期待できるため", "status": "pending", "period": "今から約1年以上"},
+{"reg_date": "2026-12-27", "posted": "2026年12月26日", "channel": "田端大学 投資学部", "video_id": "bWrpbH0UW7Q", "name": "日産自動車", "code": "7201", "dir": "up", "reason": "思惑的な買いや需給の急変によるため", "status": "pending", "period": "今から約2週間"},
+{"reg_date": "2026-12-27", "posted": "2026年12月26日", "channel": "Sho's投資情報局", "video_id": "7Vf5HySpF5E", "name": "キオクシア", "code": "285A", "dir": "up", "reason": "急落後の押し目買いや半導体需要の回復を見込むため", "status": "pending", "period": "今から約半年"}
 ]
