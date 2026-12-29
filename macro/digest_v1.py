@@ -133,9 +133,24 @@ if raw_files:
         else:
             parts.append("位置は履歴不足のため非表示")
         num = "%.1f" % v if v < 1000 else "{:,.0f}".format(v)
-        ref_lines.append("・%s %s(%s)" % (name(x), num, " / ".join(parts)))
+        note = []
+        m2 = re.match(r"(\d{4})[-M](\d{1,2})", str(x.get("as_of") or ""))
+        if m2:
+            y, mo = int(m2.group(1)), int(m2.group(2))
+            note.append("%d年%d〜%d月期" % (y, mo - 2, mo) if rid == "AI_CAPEX_BIG4" else "%d年%d月分" % (y, mo))
+        unit = {"SHIPPING_PPI": "指数", "TSMC_REV_MONTHLY": "百万台湾ドル"}.get(rid)
+        if unit:
+            note.append(unit)
+        ref_lines.append("・%s %s(%s)" % (name(x), num, " / ".join(parts)) + ("［%s］" % "・".join(note) if note else ""))
         if rid == "SHIPPING_PPI":
             ref_lines.append("※海運PPIの補助検定は、較正実験で偽陽性が名目より多めに出るため参考情報です")
+# DGS2の観測日を「金利の重し」の行に表示(古い値を使ったことが分かるようにする)
+if raw_files:
+    d2 = rr.get("DGS2") or {}
+    m3 = re.match(r"\d{4}-(\d{2})-(\d{2})", str(d2.get("as_of") or ""))
+    if d2.get("status") == "ok" and m3:
+        note2 = "［DGS2は%d/%dの値］" % (int(m3.group(1)), int(m3.group(2)))
+        L[:] = [t + note2 if t.startswith("・金利の重し:") else t for t in L]
 if ref_lines:
     L.append("■ 参考表示(総合点には加算しません・点数化なし・重み0)")
     L.extend(ref_lines)
