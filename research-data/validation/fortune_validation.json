@@ -25179,11 +25179,11 @@
   "series_id": "DEXJPUS",
   "series_name": "USDJPY(円/ドル)",
   "rule_version": "base_prev_close_v1",
-  "computed_at": "2026-12-09T16:14:53+09:00",
+  "computed_at": "2026-12-29T13:28:16+09:00",
   "base_date": "2026-11-23",
   "ret_1d_pct": -0.0816,
   "ret_5d_pct": 0.7408,
-  "ret_20d_pct": null
+  "ret_20d_pct": 1.4817
  },
  {
   "schema_version": 1,
@@ -25266,6 +25266,48 @@
   "computed_at": "2026-12-25T11:48:32+09:00",
   "base_date": "2026-12-23",
   "ret_1d_pct": 0.6957,
+  "ret_5d_pct": null,
+  "ret_20d_pct": null
+ },
+ {
+  "schema_version": 1,
+  "record_id": "astro-full_moon-20261224T0128Z",
+  "event": "full_moon",
+  "event_date_utc": "2026-12-24",
+  "series_id": "SP500",
+  "series_name": "S&P500",
+  "rule_version": "base_prev_close_v1",
+  "computed_at": "2026-12-29T13:28:16+09:00",
+  "base_date": "2026-12-23",
+  "ret_1d_pct": 0.7114,
+  "ret_5d_pct": null,
+  "ret_20d_pct": null
+ },
+ {
+  "schema_version": 1,
+  "record_id": "astro-full_moon-20261224T0128Z",
+  "event": "full_moon",
+  "event_date_utc": "2026-12-24",
+  "series_id": "VIXCLS",
+  "series_name": "VIX",
+  "rule_version": "base_prev_close_v1",
+  "computed_at": "2026-12-29T13:28:16+09:00",
+  "base_date": "2026-12-23",
+  "ret_1d_pct": -5.4847,
+  "ret_5d_pct": null,
+  "ret_20d_pct": null
+ },
+ {
+  "schema_version": 1,
+  "record_id": "astro-full_moon-20261224T0128Z",
+  "event": "full_moon",
+  "event_date_utc": "2026-12-24",
+  "series_id": "DEXJPUS",
+  "series_name": "USDJPY(円/ドル)",
+  "rule_version": "base_prev_close_v1",
+  "computed_at": "2026-12-29T13:28:16+09:00",
+  "base_date": "2026-12-23",
+  "ret_1d_pct": -0.0371,
   "ret_5d_pct": null,
   "ret_20d_pct": null
  }
