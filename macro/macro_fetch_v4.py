@@ -8,7 +8,7 @@ UA = os.environ.get("SEC_USER_AGENT", "")
 # 仮置き: (系列ID, stale許容日数=as_ofからの経過日数)。後から変更可能
 FRED = [
     ("PCEPILFE", 100), ("CPILFESL", 75), ("UNRATE", 75), ("PAYEMS", 75),
-    ("FEDFUNDS", 75), ("INDPRO", 75), ("DGS2", 5), ("BAMLH0A0HYM2", 5),
+    ("FEDFUNDS", 75), ("INDPRO", 75), ("DGS2", 10), ("BAMLH0A0HYM2", 5),
     ("PMAIZMTUSDM", 100), ("PWHEAMTUSDM", 100), ("PSOYBUSDM", 100),
 ]
 ONI_STALE = 100
