@@ -105,6 +105,33 @@ L.append("・重なり(2つ以上点灯): " + ("あり" if on_count >= 2 else "�
 if unscored:
     L.append("■ 未計算: " + " / ".join(name(r) for r in unscored))
 
+# 米国の景気・雇用・物価(観察のみ・点数計算は変えない)
+def us_lines(rr):
+    out = ["・米国の景気・雇用・物価(観察のみ・対象年月つき)"]
+    items = [("UNRATE", "失業率", "rate"), ("PAYEMS", "雇用者数の前月差", "diff"),
+             ("PCEPILFE", "コアPCE物価の前年比", "yoy"), ("CPILFESL", "コアCPIの前年比", "yoy"),
+             ("INDPRO", "鉱工業生産の前年比", "yoy")]
+    for rid, label, kind in items:
+        x = rr.get(rid) or {}
+        h = {str(a)[:7]: b for a, b in (x.get("history_3y") or []) if b is not None}
+        m = re.match(r"(\d{4})-(\d{2})", str(x.get("as_of") or ""))
+        if not m or x.get("value") is None:
+            out.append("・　%s: 取得失敗" % label)
+            continue
+        y, mo = int(m.group(1)), int(m.group(2))
+        v = float(x["value"])
+        prev = h.get("%04d-%02d" % ((y, mo - 1) if mo > 1 else (y - 1, 12)))
+        ago = h.get("%04d-%02d" % (y - 1, mo))
+        if kind == "rate":
+            t = "%.1f%%" % v + ("(前月差 %+.1fポイント)" % (v - prev) if prev is not None else "(前月データなし)")
+        elif kind == "diff":
+            t = "%+.1f万人" % ((v - prev) / 10.0) if prev is not None else "前月データなし"
+        else:
+            t = "%+.2f%%" % ((v / ago - 1) * 100) if ago else "1年前のデータなし"
+        late = "" if x.get("status") == "ok" else "・更新が遅れています"
+        out.append("・　%s: %s［%d年%d月分%s］" % (label, t, y, mo, late))
+    return out
+
 raw_files = sorted(glob.glob(os.path.join("output", "raw_*.json")))
 ref_lines = []
 if raw_files:
@@ -113,6 +140,7 @@ if raw_files:
             rr = {x.get("id"): x for x in json.load(f).get("records", [])}
     except Exception:
         rr = {}
+    ref_lines.extend(us_lines(rr))
     for rid in REF_IDS:
         x = rr.get(rid)
         if not x or x.get("status") != "ok" or x.get("value") is None:
