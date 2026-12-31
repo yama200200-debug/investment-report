@@ -504,5 +504,30 @@
       "seasonality"
     ],
     "retrieved_at": "2026-12-23T11:47:17+09:00"
+  },
+  {
+    "schema_version": 1,
+    "source": "quantpedia",
+    "guid": "https://quantpedia.com/?p=48949",
+    "title": "Top Ten Blog Posts on Quantpedia in 2026",
+    "url": "https://quantpedia.com/top-ten-blog-posts-on-quantpedia-in-2026/",
+    "published": "2026-12-30T11:52:43+00:00",
+    "categories": [
+      "Blog Post",
+      "bitcoin",
+      "cryptocurrencies",
+      "diversification",
+      "factor allocation",
+      "factor investing",
+      "gold",
+      "leveraged ETFs",
+      "LLM",
+      "machine learning",
+      "momentum",
+      "own-research",
+      "prediction markets",
+      "trendfollowing"
+    ],
+    "retrieved_at": "2026-12-31T11:57:42+09:00"
   }
 ]
