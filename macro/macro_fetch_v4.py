@@ -10,6 +10,7 @@ FRED = [
     ("PCEPILFE", 100), ("CPILFESL", 75), ("UNRATE", 75), ("PAYEMS", 75),
     ("FEDFUNDS", 75), ("INDPRO", 75), ("DGS2", 10), ("BAMLH0A0HYM2", 5),
     ("PMAIZMTUSDM", 100), ("PWHEAMTUSDM", 100), ("PSOYBUSDM", 100),
+    ("IGREA", 100),  # 参考表示のみ(weights.jsonに入れない)
 ]
 ONI_STALE = 100
 TSMC_STALE = 60

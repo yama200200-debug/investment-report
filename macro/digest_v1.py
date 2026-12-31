@@ -132,6 +132,21 @@ def us_lines(rr):
         out.append("・　%s: %s［%d年%d月分%s］" % (label, t, y, mo, late))
     return out
 
+# 運賃系の代理指標 IGREA(参考表示のみ・BDIではない)
+def igrea_lines(rr):
+    x = rr.get("IGREA") or {}
+    h = {str(a)[:7]: b for a, b in (x.get("history_3y") or []) if b is not None}
+    m = re.match(r"(\d{4})-(\d{2})", str(x.get("as_of") or ""))
+    head = "・世界の実体経済活動指数IGREA(月次・運賃系の代理指標・BDIではない)"
+    if not m or x.get("value") is None:
+        return [head + ": 取得失敗"]
+    y, mo = int(m.group(1)), int(m.group(2))
+    v = float(x["value"])
+    prev = h.get("%04d-%02d" % ((y, mo - 1) if mo > 1 else (y - 1, 12)))
+    diff = "(前月差 %+.1f)" % (v - prev) if prev is not None else "(前月データなし)"
+    late = "" if x.get("status") == "ok" else "・更新が遅れています"
+    return [head + ": %.1f%s［%d年%d月分%s］" % (v, diff, y, mo, late)]
+
 raw_files = sorted(glob.glob(os.path.join("output", "raw_*.json")))
 ref_lines = []
 if raw_files:
@@ -141,6 +156,7 @@ if raw_files:
     except Exception:
         rr = {}
     ref_lines.extend(us_lines(rr))
+    ref_lines.extend(igrea_lines(rr))
     for rid in REF_IDS:
         x = rr.get(rid)
         if not x or x.get("status") != "ok" or x.get("value") is None:
@@ -182,7 +198,7 @@ if raw_files:
 if ref_lines:
     L.append("■ 参考表示(総合点には加算しません・点数化なし・重み0)")
     L.extend(ref_lines)
-    L.append("出典(小麦・トウモロコシ・大豆): World Bank Commodity Price Data (The Pink Sheet)")
+    L.append("出典(小麦・トウモロコシ・大豆): World Bank Commodity Price Data (The Pink Sheet) / 出典(IGREA): Federal Reserve Bank of Dallas")
 
 out = os.path.join("output", "macro_digest_" + day + ".txt")
 with open(out, "w", encoding="utf-8") as f:
